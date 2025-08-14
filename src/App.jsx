@@ -3,7 +3,7 @@ import { Header } from "./components/Header/Header";
 import { MainSection } from "./components/MainSection/MainSection";
 import { useRef, createContext } from "react";
 
-export const myContext = createContext(null);
+export const myContext = (null);
 
 export const App = ({ webSitePageData, dataLessons, adventageData }) => {
   const lessonsRef = useRef(null);
